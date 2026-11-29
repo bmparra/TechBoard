@@ -44,3 +44,10 @@ h1{
 h1 span{
     color: #9747FF;     
 }
+
+section img{
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0 auto; 
+}
