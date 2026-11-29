@@ -1,12 +1,12 @@
 <h1 align="center">Techboard</h1>
 
 <p align="center">
-  <img 
-    src="https://github.com/user-attachments/assets/7eafdb6d-150b-4224-8798-6233d1ec42ae" 
-    alt="Jogo do Número Secreto"
-    width="431" 
-    height="219"
-  />
+<p align="center">
+  <img src="./img/img-do-site.png"
+       alt="Preview do TechBoard"
+       width="200">
+</p>
+  
 </p>
 <p align="center"><em>Imagem do site</em></p>
 
